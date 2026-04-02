@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ibrahim Junaid</h1>
 <h3 align="center">Aspiring Full-Stack Developer & AI Engineer Exploring backend systems, computer vision & LLM integration through real world projects</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ibrahim67182" alt="ibrahim67182" /></a> </p>
 
 - 🔭 I’m currently working on [PMT Health Index Analyzer](https://github.com/anasahmed81103/FYP-CV_based_Transformer_Health_Indexer)
 
